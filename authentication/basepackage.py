@@ -1,3 +1,4 @@
+import os
 import smtplib
 import random
 import sqlite3
@@ -12,8 +13,8 @@ class generate_otp:
           Your Email Verification code is '''+str(OTP)+'''\n\nIf this action is not initiated by you, you can safely discard this email'''
           server=smtplib.SMTP('smtp.gmail.com',587)
           server.starttls()
-          server.login('REMOVED','REMOVED')
-          server.sendmail('REMOVED',receiver,content)
+          server.login(os.environ['EMAIL_ADDRESS'],os.environ['EMAIL_APP_PASSWORD'])
+          server.sendmail(os.environ['EMAIL_ADDRESS'],receiver,content)
           return OTP
         except Exception as e:
             print(e)
