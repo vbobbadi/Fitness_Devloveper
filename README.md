@@ -2,6 +2,8 @@
 
 A web app that watches you exercise through your webcam and counts your reps.
 
+![Home page](docs/home.png)
+
 **When:** mostly built in May 2024, with final fixes in March 2025
 
 ## Why we built it
@@ -14,6 +16,8 @@ Most fitness apps tell you how to do an exercise and leave it there. They can't 
 - Shows a demo video for each exercise and talks you through the start with text-to-speech
 - Lets you sign up with an email verification code, sign in and change your password
 - Includes a BMI calculator and a chatbot for questions
+
+![Exercises page](docs/exercise.png)
 
 ## How the rep counting works
 
